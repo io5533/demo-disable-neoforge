@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.io5533.demodisable.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [ "DisableDemo" ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
